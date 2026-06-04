@@ -1,0 +1,45 @@
+/* Custom scrollbar — match FamilyCare sky/slate palette */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(203 213 225) transparent; /* slate-300 */
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgb(226 232 240); /* slate-200 */
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  transition: background-color 0.15s;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: rgb(125 211 252); /* sky-300 */
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Thin variant for sidebar/inner panels */
+.scrollbar-soft::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scrollbar-soft::-webkit-scrollbar-thumb {
+  background: rgb(226 232 240);
+  border: 1px solid transparent;
+}
+.scrollbar-soft::-webkit-scrollbar-thumb:hover {
+  background: rgb(125 211 252);
+}
